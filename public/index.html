@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniPort AI StudyMate</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>UniPort AI StudyMate</h1>
+            <p>Your AI powered academic companion learn smarter, faster, better.</p>
+        </div>
+    </header>
+
+    <section class="input-section">
+        <label for="topicInput" class="input-label">Enter a Topic</label>
+        <div class="input-group">
+            <input type="text" id="topicInput" placeholder="e.g., Electric Flux">
+            <button id="generateBtn" class="btn-primary">Generate Study Materials</button>
+        </div>
+    </section>
+
+<section class="mode-select">
+    <div class="radio-input">
+        <label class="label">
+            <input 
+                type="radio" 
+                checked=""
+                name="mode_s"
+                value="quick"
+                class="sel_option"/>
+                <p>Quick Study</p>
+        </label>
+        <label class="label">
+            <input 
+                type="radio" 
+                checked=""
+                name="mode_s" 
+                value="full"
+                class="sel_option"/>
+                <p>Full Study</p>
+        </label>
+    </div>
+   
+   
+</section>
+
+    <section id="results" class="results-container" style="display:none;">
+        <div class="lesson-card">
+            
+            
+            <h2 id="lesson-title" class="lesson-title"></h2>
+            
+            
+            <div class="lesson-section" id="lesson-summary"></div>
+            
+           
+            <div class="lesson-section" id="lesson-keypoints"></div>
+            
+            
+            <div class="lesson-section" id="lesson-mockexam"></div>
+            
+            
+            <div class="lesson-section" id="lesson-progress"></div>
+            
+            
+            <div class="lesson-actions">
+                <button id="downloadPDFBtn" class="btn-secondary">Download Lesson</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer>
+        <p>© 2025 University of Port Harcourt Hackathon Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
